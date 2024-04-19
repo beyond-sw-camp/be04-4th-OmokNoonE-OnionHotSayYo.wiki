@@ -290,7 +290,7 @@ spec:
 
 <br>
 
-### ◽ Vue deployments, Services
+### ◽ Vue deployments & Services
 
 - vue001dep.yml
 ```
