@@ -1,6 +1,6 @@
 # 빌드 및 배포 문서
 
-### 시스템 아키텍처
+### 0. 시스템 아키텍처
 
 ![image](https://github.com/beyond-sw-camp/be04-4th-OmokNoonE-OnionHotSayYo/blob/main/README_IMAGE/onionhotsayyo_system-architecture.png)
 
