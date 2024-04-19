@@ -1,6 +1,6 @@
 # 빌드 및 배포 문서
 
-####  CI/CD 환경
+ **환경**
 
 - macOS Sonoma 14.2
 
@@ -119,7 +119,8 @@ sh get-docker.sh
 
 ### **[ Github Webhook & Jenkins를 이용한 Pipeline 구축 ]**
 
-- Jenkins Credentials
+◽ Jenkins Credentials
+
 
 1. 젠킨스 도커 컨테이너에 접속해 RSA Key 생성 -> Github 접속을 위해 private key 등록
 
