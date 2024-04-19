@@ -2,7 +2,7 @@
 
  **환경**
 
-- macOS Sonoma 14.2
+◽ macOS Sonoma 14.2
 
 | 도구       | 버전   |
 | ---------- | ------ |
@@ -242,10 +242,10 @@ pipeline {
 > [!NOTE]
 > 스크립트를 통해 실행하려면 아래 매니페스트 파일들을 <a href="https://github.com/beyond-sw-camp/be04-4th-OmokNoonE-OnionHotSayYo/tree/main/infra">하나의 폴더</a>에서 관리
 
-- Spring boot deployments & services
+◽Spring boot deployments & services
 
+- boot001dep.yml
 ```
-# boot001dep.yml
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -268,8 +268,10 @@ spec:
         - containerPort: 8888
 ```
 
+<br>
+
+- boot001ser.yml
 ```
-#boot001ser.yml
 apiVersion: v1
 kind: Service
 metadata:
@@ -287,10 +289,10 @@ spec:
 
 
 <br>
-- Vue deployments, Services
+◽ Vue deployments, Services
 
+- vue001dep.yml
 ```
-#vue001dep.yml
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -313,9 +315,10 @@ spec:
         ports:
         - containerPort: 5173
 ```
+<br>
 
+- vue001ser.yml
 ```
-#vue001ser.yml
 apiVersion: v1
 kind: Service
 metadata:
@@ -333,15 +336,13 @@ spec:
     app: vue001kube
 ```
 
-
-
 ---
-
 
 <br>
 
-- 스크립트 파일(<a href="https://github.com/beyond-sw-camp/be04-4th-OmokNoonE-OnionHotSayYo/blob/main/infra/onion.sh">onion.sh</a>) 실행
+◽ 스크립트 파일 실행
 
+- <a href="https://github.com/beyond-sw-camp/be04-4th-OmokNoonE-OnionHotSayYo/blob/main/infra/onion.sh">onion.sh</a>
 ```
 # 디렉토리 경로 설정
 KUBE_DIR=../../infra
