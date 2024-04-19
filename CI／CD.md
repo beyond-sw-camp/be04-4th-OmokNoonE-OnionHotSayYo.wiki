@@ -242,7 +242,7 @@ pipeline {
 > [!NOTE]
 > 스크립트를 통해 실행하려면 아래 매니페스트 파일들을 <a href="https://github.com/beyond-sw-camp/be04-4th-OmokNoonE-OnionHotSayYo/tree/main/infra">하나의 폴더</a>에서 관리
 
-◽Spring boot deployments & services
+### ◽Spring boot deployments & services
 
 - boot001dep.yml
 ```
@@ -289,7 +289,8 @@ spec:
 
 
 <br>
-◽ Vue deployments, Services
+
+### ◽ Vue deployments, Services
 
 - vue001dep.yml
 ```
@@ -340,7 +341,7 @@ spec:
 
 <br>
 
-◽ 스크립트 파일 실행
+### ◽ 스크립트 파일 실행
 
 - <a href="https://github.com/beyond-sw-camp/be04-4th-OmokNoonE-OnionHotSayYo/blob/main/infra/onion.sh">onion.sh</a>
 ```
