@@ -117,7 +117,7 @@ sh get-docker.sh
 <br>
 
 
-### **[ Github Webhook & Jenkins를 이용한 Pipeline 구축 ]**
+### Github Webhook & Jenkins를 이용한 Pipeline 구축
 
 ◽ Jenkins Credentials
 
